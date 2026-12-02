@@ -15,6 +15,7 @@ public class HelloServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
         response.setContentType("text/html; charset=UTF-8");
+        String lienChat = response.encodeURL(request.getContextPath() + "/index.xhtml");
         try (PrintWriter out = response.getWriter()) {
             out.println("<!DOCTYPE html>");
             out.println("<html lang=\"fr\">");
@@ -23,6 +24,7 @@ public class HelloServlet extends HttpServlet {
             out.println("<h1>TP 2 Khabot</h1>");
             out.println("<p>Test du serveur réussi : cette réponse est générée par HelloServlet.</p>");
             out.println("<p>L'application Jakarta EE est déployée et la servlet répond correctement.</p>");
+            out.println("<p><a href=\"" + lienChat + "\">Ouvrir le chat JSF</a></p>");
             out.println("</body></html>");
         }
     }

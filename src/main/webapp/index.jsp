@@ -10,6 +10,7 @@
     <p>Cette page JSP permet de vérifier les points d'entrée de l'application.</p>
     <ul>
         <li><a href="hello-servlet">Tester le serveur avec HelloServlet</a></li>
+        <li><a href="index.xhtml">Ouvrir le chat JSF avec Gemini</a></li>
     </ul>
 </body>
 </html>
