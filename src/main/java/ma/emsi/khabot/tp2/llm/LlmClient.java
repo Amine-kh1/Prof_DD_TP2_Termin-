@@ -10,9 +10,7 @@ import jakarta.enterprise.context.Dependent;
 
 import java.io.Serializable;
 
-/**
- * Gère les échanges avec Gemini en utilisant LangChain4j.
- */
+
 @Dependent
 public class LlmClient implements Serializable {
 
