@@ -43,18 +43,12 @@ public class Bb implements Serializable {
      * Dernière question posée par l'utilisateur.
      */
     private String question;
-    /**
-     * Dernière réponse de l'API Gemini.
-     */
     private String reponse;
     /**
      * La conversation depuis le début.
      */
     private StringBuilder conversation = new StringBuilder();
 
-    /**
-     * Client pour envoyer la question au LLM et recevoir sa réponse.
-     */
     @Inject
     private LlmClient llmClient;
 
@@ -112,8 +106,6 @@ public class Bb implements Serializable {
     }
 
     /**
-     * Envoie la question au LLM en passant par LangChain4j.
-     *
      * @return null pour rester sur la même page.
      */
     public String envoyer() {
